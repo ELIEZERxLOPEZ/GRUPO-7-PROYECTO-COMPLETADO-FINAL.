@@ -1,0 +1,151 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-geist), 'Geist', system-ui, sans-serif;
+  --font-display: var(--font-bricolage), 'Bricolage Grotesque', system-ui, sans-serif;
+
+  --color-tag: var(--tag);
+  --color-tag-foreground: var(--tag-foreground);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  color-scheme: light;
+  /* Pasto claro, tinta de monte, verde potrero y amarillo de arete ganadero */
+  --background: oklch(0.966 0.009 118);
+  --foreground: oklch(0.205 0.028 152);
+  --card: oklch(0.985 0.005 118);
+  --card-foreground: oklch(0.205 0.028 152);
+  --popover: oklch(0.985 0.005 118);
+  --popover-foreground: oklch(0.205 0.028 152);
+  --primary: oklch(0.4 0.075 150);
+  --primary-foreground: oklch(0.97 0.009 118);
+  --secondary: oklch(0.92 0.014 118);
+  --secondary-foreground: oklch(0.205 0.028 152);
+  --muted: oklch(0.925 0.012 118);
+  --muted-foreground: oklch(0.46 0.022 150);
+  --accent: oklch(0.83 0.155 88);
+  --accent-foreground: oklch(0.205 0.028 152);
+  --tag: oklch(0.83 0.155 88);
+  --tag-foreground: oklch(0.205 0.028 152);
+  --chart-1: var(--primary);
+  --chart-2: var(--tag);
+  --destructive: oklch(0.56 0.19 30);
+  --border: oklch(0.86 0.014 118);
+  --input: oklch(0.86 0.014 118);
+  --ring: oklch(0.4 0.075 150);
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+  ::selection {
+    background: var(--tag);
+    color: var(--tag-foreground);
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+  font-variation-settings: 'opsz' 96;
+}
+
+@utility grain {
+  position: relative;
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.09;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@utility animate-marquee {
+  animation: marquee 38s linear infinite;
+}
+
+@keyframes catalog-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.catalog-enter { animation: catalog-in .65s ease-out both; }
+.product-card { animation: catalog-in .55s ease-out both; transition: transform .25s ease; }
+.product-card:hover { transform: translateY(-3px); }
+.order-row { animation: catalog-in .5s ease-out both; transition: background-color .25s ease; }
+.order-row:hover { background-color: var(--secondary); }
+.price-reveal { display: inline-block; transition: transform .25s ease; }
+.group:hover .price-reveal { transform: translateY(-2px); }
+
+@keyframes text-scroll-reveal {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .scroll-reveal-content :is(h1, h2, h3, p):not(.sr-only) {
+      animation: text-scroll-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .catalog-enter, .product-card, .order-row { animation: none; transition: none; }
+  .product-card:hover, .group:hover .price-reveal { transform: none; }
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}

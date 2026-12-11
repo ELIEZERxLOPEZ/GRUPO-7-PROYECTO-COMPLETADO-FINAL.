@@ -1,0 +1,42 @@
+---
+title: La granja de ejemplo
+productos:
+  - { id: 20, section: animales, name: Terneros, category: Bovinos, quantity: 12, unit: animales, amount: 18000, image: /img/productos/terneros.jpg }
+  - { id: 21, section: animales, name: Cerdos, category: Porcinos, quantity: 24, unit: animales, amount: 9500, image: /img/productos/cerdos.jpg }
+  - { id: 22, section: animales, name: Ovejas, category: Ovinos, quantity: 18, unit: animales, amount: 8000, image: /img/productos/ovejas.jpg }
+  - { id: 23, section: animales, name: Cabras, category: Caprinos, quantity: 15, unit: animales, amount: 7500, image: /img/productos/cabras.jpg }
+  - { id: 24, section: animales, name: Caballos, category: Equinos, quantity: 5, unit: animales, amount: 50000, image: /img/productos/caballos.jpg }
+  - { id: 25, section: animales, name: Conejos, category: Conejos, quantity: 20, unit: animales, amount: 1200, image: /img/productos/conejos.jpg }
+  - { id: 26, section: animales, name: Patos de corral, category: Aves, quantity: 30, unit: animales, amount: 800, image: /img/productos/patos.jpg }
+  - { id: 27, section: animales, name: Pavos de corral, category: Aves, quantity: 15, unit: animales, amount: 1800, image: /img/productos/pavos.jpg }
+  - { id: 28, section: animales, name: Pollos de campo, category: Aves, quantity: 80, unit: animales, amount: 550, image: /img/productos/pollos.jpg }
+  - { id: 29, section: cultivos, name: Plátanos, category: Cosechas, quantity: 150, unit: unidades, amount: 35, image: /img/productos/platanos.jpg }
+  - { id: 30, section: cultivos, name: Tomates frescos, category: Cosechas, quantity: 75, unit: libras, amount: 65, image: /img/productos/tomates.jpg }
+  - { id: 31, section: cultivos, name: Aguacates, category: Cosechas, quantity: 60, unit: unidades, amount: 70, image: /img/productos/aguacates.jpg }
+  - { id: 32, section: cultivos, name: Yuca de la finca, category: Cosechas, quantity: 100, unit: libras, amount: 45, image: /img/productos/yuca.jpg }
+  - { id: 33, section: cultivos, name: Maíz de la finca, category: Cosechas, quantity: 100, unit: libras, amount: 40, image: /img/productos/maiz.jpg }
+  - { id: 34, section: cultivos, name: Lechugas, category: Cosechas, quantity: 80, unit: unidades, amount: 55, image: /img/productos/lechugas.jpg }
+  - { id: 35, section: productos, name: Leche fresca, category: Lácteos, quantity: 120, unit: litros, amount: 90, image: /img/productos/leche.jpg }
+  - { id: 36, section: productos, name: Queso de granja, category: Lácteos, quantity: 35, unit: libras, amount: 300, image: /img/productos/queso.jpg }
+  - { id: 37, section: productos, name: Miel de abeja, category: Productos, quantity: 25, unit: frascos, amount: 450, image: /img/productos/miel.jpg }
+  - { id: 38, section: productos, name: Alimento para aves, category: Alimentación, quantity: 30, unit: sacos, amount: 1300, image: /img/productos/alimento-aves.jpg }
+  - { id: 39, section: productos, name: Alimento para ganado, category: Alimentación, quantity: 25, unit: sacos, amount: 1500, image: /img/productos/alimento-ganado.jpg }
+  - { id: 40, section: productos, name: Heno y forraje, category: Alimentación, quantity: 40, unit: pacas, amount: 450, image: /img/productos/heno.jpg }
+  - { id: 41, section: productos, name: Sales minerales, category: Alimentación, quantity: 20, unit: sacos, amount: 750, image: /img/productos/sales.jpg }
+  - { id: 42, section: productos, name: Vitaminas veterinarias, category: Salud animal, quantity: 15, unit: unidades, amount: 650, image: /img/productos/vitaminas.jpg }
+  - { id: 43, section: productos, name: Desparasitante veterinario, category: Salud animal, quantity: 15, unit: unidades, amount: 850, image: /img/productos/desparasitante.jpg }
+  - { id: 44, section: productos, name: Vacunas veterinarias, category: Salud animal, quantity: 20, unit: dosis, amount: 350, image: /img/productos/vacunas.jpg }
+  - { id: 45, section: productos, name: Botiquín veterinario, category: Salud animal, quantity: 8, unit: kits, amount: 2200, image: /img/productos/botiquin.jpg }
+  - { id: 46, section: productos, name: Bebederos, category: Equipamiento, quantity: 12, unit: unidades, amount: 1100, image: /img/productos/bebederos.jpg }
+  - { id: 47, section: productos, name: Comederos, category: Equipamiento, quantity: 12, unit: unidades, amount: 1200, image: /img/productos/comederos.jpg }
+  - { id: 48, section: productos, name: Herramientas de campo, category: Equipamiento, quantity: 10, unit: kits, amount: 2800, image: /img/productos/herramientas.jpg }
+  - { id: 49, section: productos, name: Semillas para cultivo, category: Cultivo, quantity: 30, unit: paquetes, amount: 180, image: /img/productos/semillas.jpg }
+  - { id: 50, section: productos, name: Abono orgánico, category: Cultivo, quantity: 30, unit: sacos, amount: 450, image: /img/productos/abono.jpg }
+equipo:
+  - { id: 70, name: Ana Pérez, category: Cuidadora de animales, description: Alimentación, limpieza de corrales y seguimiento del bienestar animal. }
+  - { id: 71, name: Pedro Sánchez, category: Encargado de ordeño, description: Ordeño higiénico, limpieza de equipos y registro de producción de leche. }
+  - { id: 72, name: Dra. Laura Méndez, category: Veterinaria, description: Revisiones de salud, vacunación y seguimiento de tratamientos bajo criterio profesional. }
+  - { id: 73, name: Carlos Núñez, category: Supervisor de granja, description: Coordina tareas, supervisa al equipo y revisa las operaciones diarias. }
+  - { id: 74, name: Sofía Jiménez, category: Administradora, description: Organiza inventario, ventas, finanzas y planificación de la granja. }
+  - { id: 75, name: Luis Ramírez, category: Encargado de cultivos, description: Siembra, riego, cuidado de parcelas y seguimiento de cosechas. }
+---
